@@ -3,7 +3,7 @@
 
 This repository accompanies the manuscript:
 
-**“Longitudinal deep-learning segmentation of enlarged perivascular spaces in multi-cohort MRI”**  
+**“Longitudinal deep-learning segmentation of enlarged perivascular spaces in multi-cohort MRI – Elevated blood pressure is associated with greater PVS progression”**  
 *Hayashi et al., preparing review for Medical Image Analysis, 2026*
 
 This pre-acceptance repository provides:

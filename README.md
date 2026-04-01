@@ -4,7 +4,7 @@
 This repository accompanies the manuscript:
 
 **“Longitudinal deep-learning segmentation of enlarged perivascular spaces in multi-cohort MRI”**  
-*Hayashi et al., preparing submission for Imaging Neuroscience, 2025*
+*Hayashi et al., preparing review for Medical Image Analysis, 2026*
 
 This pre-acceptance repository provides:
 - A description of the model architecture  

@@ -3,8 +3,8 @@
 
 This repository accompanies the manuscript:
 
-**“Longitudinal deep-learning segmentation of enlarged perivascular spaces in multi-cohort MRI – Elevated blood pressure is associated with greater PVS progression”**  
-*Hayashi et al., preparing review for Medical Image Analysis, 2026*
+**“Long-PVSUNet: A longitudinal deep learning framework for count-oriented perivascular space segmentation in brain MRI”**  
+*Hayashi et al., preparing review, 2026*
 
 This pre-acceptance repository provides:
 - A description of the model architecture  
@@ -24,7 +24,7 @@ Long-UNet is a deep convolutional neural network designed for accurate segmentat
 Model features include:
 - Long skip connections  
 - Feature fusion  
-- Noise-robust training  
+- imbalance aware loss  
 
 The approach supports:
 - Cross-sectional segmentation  
@@ -33,18 +33,7 @@ The approach supports:
 
 ---
 
-## 2. Repository Structure (Pre-Acceptance)
-
-```
-LongUNet-PVS/
-│
-├── data/
-│   ├── ukbb/
-│   ├── adni/
-│   └── mas/
-│
-└── README.md
-```
+## 2. Repository Structure
 
 **Full source code will be released upon acceptance.**
 
@@ -65,7 +54,7 @@ This repository includes only **non-identifiable example images**.
 
 ## 4. Code Availability (Pre-Acceptance)
 
-The implementation of Long-UNet, including training, validation, inference, and preprocessing, will be made publicly available **after manuscript acceptance**.
+The implementation of Long-PVSUNet, including training, validation, inference, and preprocessing, will be made publicly available **after manuscript acceptance**.
 
 A DOI-linked repository will be provided at that time.
 
